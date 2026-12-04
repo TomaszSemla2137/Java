@@ -28,18 +28,18 @@
 Pamiętaj, że wszystkie zadania powinny być realizowane zgodnie z paradygmatem programowania obiektowego i w oparciu o materiały dostarczone w wykładach.
 ## Podpowiedzi i wskazówki:
 
-## Zadanie 1:
+### Zadanie 1:
     
     Pamiętaj, że saldo konta powinno być prywatne, a metody do wpłacania i wycofywania pieniędzy powinny być publiczne.
-## Zadanie 2:
+### Zadanie 2:
     
     Upewnij się, że konstruktor inicjalizuje wszystkie pola klasy Klient.
-## Zadanie 3:
+### Zadanie 3:
     
     Lista kont klientów powinna być prywatna, a metody do dodawania i usuwania kont powinny być publiczne.
-## Zadanie 4:
+### Zadanie 4:
     
     Metoda wypiszStanKonta() powinna być publiczna i wypisywać aktualne saldo konta.
-## Zadanie 5:
+### Zadanie 5:
     
     Stwórz klasę główną (Main), która będzie uruchamiać aplikację i zarządzać interakcjami z użytkownikiem.
